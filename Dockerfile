@@ -29,6 +29,7 @@ RUN paru -Sy \
     ruby-sass\
     rubygems\
     scala\
+    tree\
     --noconfirm
 RUN paru -Sccd --noconfirm
 USER root
