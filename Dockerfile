@@ -1,4 +1,4 @@
-FROM danysk/manjaro-with-zsh:349.20260922.0552
+FROM danysk/manjaro-with-zsh:350.20261209.0414
 USER build
 RUN paru -Sy\
     archlinux-keyring\
